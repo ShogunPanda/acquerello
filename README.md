@@ -1,10 +1,5 @@
 # acquerello
 
-[![Version](https://img.shields.io/npm/v/acquerello.svg)](https://npm.im/acquerello)
-[![Dependencies](https://img.shields.io/librariesio/release/npm/acquerello)](https://libraries.io/npm/acquerello)
-[![Build](https://github.com/ShogunPanda/acquerello/workflows/CI/badge.svg)](https://github.com/ShogunPanda/acquerello/actions?query=workflow%3ACI)
-[![Coverage](https://img.shields.io/codecov/c/gh/ShogunPanda/acquerello?token=wUfs01bBGb)](https://codecov.io/gh/ShogunPanda/acquerello)
-
 Template based terminal coloring made really easy.
 
 http://sw.cowtech.it/acquerello
